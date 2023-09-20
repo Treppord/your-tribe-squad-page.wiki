@@ -6,11 +6,17 @@ Welcome to the LinkUp GitHub Wiki! LinkUp is a social platform designed for FDND
 
 
 ## Table of Contents
-- [Introduction](#linkup---fdnd-student-social-platform)
+- [Development Cycle](#development-cycle)
 - [Getting Started](#getting-started)
 - [Code Snippets](#code-snippets)
 - [Design](#design)
 - [Contributing](#contributing)
+
+## Development Cycle
+
+We started by discussing what we wanted to make, very quickly we came up with a social media platform to host all the profile cards.
+Soon after that we started designing breakdowns and logo designs, and along the way we came up with the name 'LinkUp'.
+
 
 ## Getting Started
 
