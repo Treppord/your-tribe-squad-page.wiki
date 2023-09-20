@@ -23,4 +23,4 @@ To set up LinkUp on your local machine, follow these steps:
 
 1. Clone the LinkUp GitHub repository:
    ```bash
-   git clone https://github.com/your-linkup-repo.git
+   git clone https://github.com/Treppord/your-tribe-squad-page.git
