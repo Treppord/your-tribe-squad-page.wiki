@@ -24,7 +24,7 @@ You **link** your github profile card to the website to recieve **up** votes!.
 
 ### Miro Documentation
 
-![Miro](your-tribe-squad-page/blob/main/MIRO.pdf)
+![](https://i.imgur.com/ShUooRk.png)
 
 ### Notepad sketching
 
