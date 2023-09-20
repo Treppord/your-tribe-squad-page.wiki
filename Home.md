@@ -38,17 +38,17 @@ At the beginning of this project, we had to create a team canvas. We had to disc
 
 #### The Sketches
 We've made different sketch for the design. We had different ideas and make different drawing to visualize it.
-![schets 1](docs/schetsen/IMG_0992.jpg)
-![schets 1](docs/schetsen/IMG_0993.jpg)
-![schets 1](docs/schetsen/IMG_0994.jpg)
-![schets 1](docs/schetsen/IMG_0995.jpg)
-![schets 1](docs/schetsen/IMG_0996.jpg)
-![schets 1](docs/schetsen/IMG_0997.jpg)
-![schets 1](docs/schetsen/IMG_0998.jpg)
+
+<img src="https://i.imgur.com/5a8B92n.jpg" alt="Your Image" width="200">
+<img src="https://i.imgur.com/VwkkDaL.jpg" alt="Your Image" width="200">
+
+
 
 #### The breakdown sketches
 eventually we made a design and we analyzed the page so we can create it in visual studio code
-![breakdown](docs/schetsen/Untitled_Artwork 2.jpg)
+
+<img src="https://i.imgur.com/hYJkDXC.jpg" alt="Your Image" width="400">
+
 
 
 ## Getting Started
