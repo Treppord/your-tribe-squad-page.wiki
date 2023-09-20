@@ -35,6 +35,7 @@ You **link** your github profile card to the website to recieve **up** votes!.
 #### The team canvas
 At the beginning of this project, we had to create a team canvas. We had to discuss what goal we were seeking. We also had to look into thing like our strengths & weaknesses. We have filled in this form and created some rules and roles.
 
+![Team canvas](https://i.imgur.com/Y8mVBWh.png)
 
 #### The Sketches
 We've made different sketch for the design. We had different ideas and make different drawing to visualize it.
