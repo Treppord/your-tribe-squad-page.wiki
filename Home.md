@@ -19,6 +19,20 @@ Soon after that we started designing breakdowns and logo designs, and along the 
 You **link** your github profile card to the website to recieve **up** votes!.
 
 
+***
+
+
+### Miro Documentation
+
+![Miro Documentation](https://i.imgur.com/ShUooRk.png)
+
+### Notepad sketching
+
+<img src="https://i.imgur.com/2kvltnr.jpg" alt="Your Image" width="200">
+<img src="https://i.imgur.com/YD0Kx6n.jpg" alt="Your Image" width="200">
+<img src="https://i.imgur.com/tGlNpOL.jpg" alt="Your Image" width="200">
+
+
 
 
 ## Getting Started
