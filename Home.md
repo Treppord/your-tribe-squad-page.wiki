@@ -8,6 +8,7 @@ Welcome to the LinkUp GitHub Wiki! LinkUp is a social platform designed for FDND
 ## Table of Contents
 - [Development Cycle](#development-cycle)
 - [Code Snippets](#code-snippets)
+- [Functionality](#functionality)
 - [Design](#design)
 - [Contributing](#contributing)
 
@@ -55,9 +56,10 @@ eventually we made a design and we analyzed the page so we can create it in visu
 ## Code Snippets
 
 
+## Functionality
+
 
 ## Design
-
 
 
 ## Contributing
