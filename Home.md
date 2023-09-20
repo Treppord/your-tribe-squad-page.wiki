@@ -24,7 +24,7 @@ You **link** your github profile card to the website to recieve **up** votes!.
 
 ### Miro Documentation
 
-![Miro Documentation](https://i.imgur.com/ShUooRk.png)
+![Miro](your-tribe-squad-page/blob/main/MIRO.pdf)
 
 ### Notepad sketching
 
@@ -32,12 +32,11 @@ You **link** your github profile card to the website to recieve **up** votes!.
 <img src="https://i.imgur.com/YD0Kx6n.jpg" alt="Your Image" width="200">
 <img src="https://i.imgur.com/tGlNpOL.jpg" alt="Your Image" width="200">
 
-#The team canvas
+#### The team canvas
 At the beginning of this project, we had to create a team canvas. We had to discuss what goal we were seeking. We also had to look into thing like our strengths & weaknesses. We have filled in this form and created some rules and roles.
 
-![Team Canvas](docs/Team Canvas 1.0.pdf)
 
-#The Sketches
+#### The Sketches
 We've made different sketch for the design. We had different ideas and make different drawing to visualize it.
 ![schets 1](docs/schetsen/IMG_0992.jpg)
 ![schets 1](docs/schetsen/IMG_0993.jpg)
@@ -47,10 +46,9 @@ We've made different sketch for the design. We had different ideas and make diff
 ![schets 1](docs/schetsen/IMG_0997.jpg)
 ![schets 1](docs/schetsen/IMG_0998.jpg)
 
-#The breakdown sketches
+#### The breakdown sketches
 eventually we made a design and we analyzed the page so we can create it in visual studio code
-![breakdown 1](docs/schetsen/Untitled_Artwork 2.jpg)
-
+![breakdown](docs/schetsen/Untitled_Artwork 2.jpg)
 
 
 ## Getting Started
