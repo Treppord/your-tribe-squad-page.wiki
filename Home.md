@@ -28,6 +28,31 @@ We started off by analysing different social media platforms such as Facebook an
 
 After we made up our minds and had certainty in our goal we started designing. Sammy quickly started creating a logo and thinking about what the best way was to express the color patterns into the website. Soon we had a blueprint on which we could expand our thought process. That's when Koen and Jasper started diving deep into the HTML and CSS of the front page.
 
+#### Logo
+
+After talking about the different names that came to mind, we eventually came up with the name LinkUp. We also talked about names like YourFDND, MyProject and more. After deciding on naming the site LinkUp we thought about adding a subtitle called: A FDND project.
+ 
+We made different sketches for the name. We wanted to do something with the typography. Some sketches did some different things with the up in LinkUp. It had us thinking about the up sign in Mario Bros when you collect a up item. When that idea came to mind we decided to try to recreate it in Illustrator
+
+<img src="https://i.imgur.com/6BajcIY.png" alt="Your Image" width="200">
+
+
+Sammy Took the idea into the program and after some sketches and making, Sammy created a style guide.
+
+<img src="https://i.imgur.com/hgAlfmt.png" alt="Your Image" width="200">
+<img src="https://i.imgur.com/XzcTb5y.png" alt="Your Image" width="200">
+<img src="https://i.imgur.com/VX4bN5O.png" alt="Your Image" width="200">
+
+
+#### Typography
+
+We were looking for a good font besides the logo. We fooled around with some fonts like Skyscraper, and Montserrat. Eventually we used Montserrat as main font, which we also use for the logo. But after that we decided to change it into Mosk a Free open source professional font and used it for most of the site. 
+
+#### Color pattern
+
+While making the site we walked into some ideas. Firstly we made the background a gradient and everything besides that we made white. After some developing we got feedback for our made identity for LinkUp. Someone said we could make it more align with the FDND identity. Eventually we made it more calm by making the background grayish and the text and logo still white to create a obvious contrast. We wanted to make de identity modern and tight. 
+
+
 ### Building
 
 After Designing was set and done Jasper focussed on the JS functionality of each frame and a Login/Register system to give the website a more professional feel. Koen made sure the HTML had the right setup, using elements and classes such as `<span>` and `<div>` to give it a clean and tidy setup.
