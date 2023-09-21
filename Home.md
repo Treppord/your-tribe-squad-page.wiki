@@ -11,7 +11,6 @@ Welcome to the LinkUp GitHub Wiki! LinkUp is a social platform designed for FDND
 ## Table of Contents
 - [Development Cycle](#development-cycle)
 - [Code Snippets](#code-snippets)
-- [Design](#design)
 - [Contributing](#contributing)
 
 ## Development Cycle
@@ -279,9 +278,6 @@ iframeContainers.forEach(container => {
 </details>
 
 
-## Design
-
-`SAMMY SCHRIJF HIER WAT HET PROCESS WAS VAN HET LOGO ONTWERP EN WEBSITE DESIGN`
 
 ## Contributing
 
