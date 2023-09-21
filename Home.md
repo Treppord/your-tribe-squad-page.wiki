@@ -260,8 +260,11 @@ iframeContainers.forEach(container => {
 
 ## Contributing
 
-We have worked together a lot. For instance we started to think about what kind of website we wanted to create. Did we want to create an overview of everbody's card? Or did we want to create a kind of platform in which you can share your own profile card. One that is also interactive in which you can login and upvote? We decided we wanted to go with the latter option. We all made our own sketches and designs of the site, but also of the logo we wanted to use. We decided to use Sammy's logo for the site and we all had the same ideas of how the website itself should look like. 
-That same day we had already started building our website and came quiet a long way. Since Jasper already had some experience with Javascript. He made a login button after school and we were all very excited about the progress on the next day. Koen focused on the html and made the pop up available for when you click on the iframes. Sammy found a really nice fond to use and here background in graphic design really helped us get everything in shape. 
+We have worked together a lot. For instance we started to think about what kind of website we wanted to create. Did we want to create an overview of everbody's card? Or did we want to create a kind of platform in which you can share your own profile card. One that is also interactive in which you can login and upvote? We decided we wanted to go with the latter option.
+
+We all made our own sketches and designs of the site, but also of the logo we wanted to use. We decided to use Sammy's logo for the site and we all had the same ideas of how the website itself should look like. That same day we had already started building our website and came quiet a long way. 
+
+Since Jasper already had some experience with Javascript. He made a login button after school and we were all very excited about the progress on the next day. Koen focused on the html and made the pop up available for when you click on the iframes. Sammy found a really nice fond to use and her background in graphic design really helped us get everything in shape. 
 
 Everybody was communicating very clear during the whole process. Which was a big relieve because it had made everything very easy and calming.
 
