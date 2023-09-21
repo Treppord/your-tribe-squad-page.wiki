@@ -5,6 +5,9 @@ Welcome to the LinkUp GitHub Wiki! LinkUp is a social platform designed for FDND
 
 
 
+
+
+
 ## Table of Contents
 - [Development Cycle](#development-cycle)
 - [Code Snippets](#code-snippets)
@@ -54,8 +57,8 @@ eventually we made a design and we analyzed the page so we can create it in visu
 
 
 ## Code Snippets
-
-Login button functionality
+<details>
+<summary>Login button functionality</summary>
 
 ```javascript
 // Function to show the login/register pop-up
@@ -77,7 +80,9 @@ document.getElementById("loginButton").addEventListener("click", showPopup);
 document.getElementById("closeButton").addEventListener("click", closePopup);
 ```
 
-Login and register functionality using a .json file as account information.
+</details>
+<details>
+<summary>Login and register functionality using a .json file as account information</summary>
 
 ```javascript
 // Function to handle user login
@@ -168,8 +173,10 @@ function logoutUser() {
     setLoggedIn(false);
 }
 ```
+</details>
 
-`Visite Kaartje` click functionality
+<details>
+<summary>Visite Kaartje click functionality</summary>
 
 ```javascript
 function enlargeFrame(button) {
@@ -198,7 +205,10 @@ function enlargeFrame(button) {
 }
 ```
 
-`Visite Kaartje` overlay functionality
+</details>
+
+<details>
+<summary>Visite Kaartje overlay functionality</summary>
 
 ```javascript
 // Get all iframe containers and their corresponding overlays
@@ -218,6 +228,7 @@ iframeContainers.forEach(container => {
     });
 });
 ```
+</details>
 
 
 ## Design
