@@ -256,6 +256,7 @@ iframeContainers.forEach(container => {
 `SAMMY SCHRIJF HIER WAT HET PROCESS WAS VAN HET LOGO ONTWERP EN WEBSITE DESIGN`
 
 ## Contributing
+We have worked together a lot. For instance we started to think about what kind of website we wanted to create. Did we want to create an overview of everbody's card? Or did we want to create a kind of platform in which you can share your own profile card. One that is also interactive in which you can login and upvote?
 
 ![](https://i.imgur.com/uKwIU8D.png)
 
