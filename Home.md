@@ -30,7 +30,7 @@ After we made up our minds and had certainty in our goal we started designing. S
 
 ### Building
 
-After Designing was set and done Jasper focussed on the JS functionality of each frame and a Login/Register system to give the website a more professional feel. Koen made sure the HTML had the right setup, using elements and classes such as <span> and <div> to give it a clean and tidy setup.
+After Designing was set and done Jasper focussed on the JS functionality of each frame and a Login/Register system to give the website a more professional feel. Koen made sure the HTML had the right setup, using elements and classes such as `<span>` and `<div>` to give it a clean and tidy setup.
 
 ### Intergrate
 
