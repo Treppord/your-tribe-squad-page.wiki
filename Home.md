@@ -28,18 +28,18 @@ You **link** your github profile card to the website to recieve **up** votes!.
 
 ![](https://i.imgur.com/ShUooRk.png)
 
-### Notepad sketching
+### Notepad Drawings
 
 <img src="https://i.imgur.com/2kvltnr.jpg" alt="Your Image" width="200">
 <img src="https://i.imgur.com/YD0Kx6n.jpg" alt="Your Image" width="200">
 <img src="https://i.imgur.com/tGlNpOL.jpg" alt="Your Image" width="200">
 
-#### The team canvas
+#### The Teamcanvas
 At the beginning of this project, we had to create a team canvas. We had to discuss what goal we were seeking. We also had to look into thing like our strengths & weaknesses. We have filled in this form and created some rules and roles.
 
 ![Team canvas](https://i.imgur.com/Y8mVBWh.png)
 
-#### The Sketches
+#### Sketches
 We've made different sketch for the design. We had different ideas and make different drawing to visualize it.
 
 <img src="https://i.imgur.com/5a8B92n.jpg" alt="Your Image" width="200">
@@ -53,7 +53,7 @@ eventually we made a design and we analyzed the page so we can create it in visu
 <img src="https://i.imgur.com/hYJkDXC.jpg" alt="Your Image" width="400">
 
 
-
+***
 
 
 ## Code Snippets
