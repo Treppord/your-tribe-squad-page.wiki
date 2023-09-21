@@ -293,5 +293,3 @@ After the campfire session we came to the conclusion that we did quiet well, reg
 We came to the conclusion that the insides from Koen has significantly helped the functionality and the operation of the site, also he showed good initiative and had a lot of ideas. Furthermore we were really happy the way that Sammy made the website to look so much better graphically and her designs, sketches and tips were very useful and Koen and Jasper have learned a lot from her. Jasper already has a lot of experience, especially with Javascript and it has put us at such an advantage. He is also so passionate and enthusiastic about the website and working together for this project which gives him a lot of very creative ideas. Because of his excitement about the project he made sure everybody got involved and it made the working progress way more fun. 
 
 ![](https://i.imgur.com/uKwIU8D.png)
-
-`KOEN SCHRIJF HIER WAT IEDEREEN HEEFT GEDAAN VOOR T PROJECT`
