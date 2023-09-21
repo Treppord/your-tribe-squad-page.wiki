@@ -20,6 +20,26 @@ We started by discussing what we wanted to make, very quickly we came up with a 
 Soon after that we started designing breakdowns and logo designs, and along the way we came up with the name 'LinkUp'. Why LinkUp?
 You **link** your github profile card to the website to recieve **up** votes!.
 
+### Analyse
+
+We started off by analysing different social media platforms such as Facebook and Instagram and inspect their webpages to view how they created and shaped their platforms. Following that process we tried out different color patterns and see what would most fit our breakdown and current thought idea.
+
+### Designing
+
+After we made up our minds and had certainty in our goal we started designing. Sammy quickly started creating a logo and thinking about what the best way was to express the color patterns into the website. Soon we had a blueprint on which we could expand our thought process. That's when Koen and Jasper started diving deep into the HTML and CSS of the front page.
+
+### Building
+
+After Designing was set and done Jasper focussed on the JS functionality of each frame and a Login/Register system to give the website a more professional feel. Koen made sure the HTML had the right setup, using elements and classes such as <span> and <div> to give it a clean and tidy setup.
+
+### Intergrate
+
+During the Intergration process we tried to connect every single Profile Card into the iframe's, which was quite a task in itself.
+
+### Test
+
+During the testing process we found out some of the methods used within HTML, CSS and JS Code was quite primitive or out dated. So we went through the cycle a few more times before we are satisfied with the result.
+
 
 ***
 
