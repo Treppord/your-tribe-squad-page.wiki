@@ -55,11 +55,13 @@ During the testing process we found out some of the methods used within HTML, CS
 <img src="https://i.imgur.com/tGlNpOL.jpg" alt="Your Image" width="200">
 
 #### The Teamcanvas
+
 At the beginning of this project, we had to create a team canvas. We had to discuss what goal we were seeking. We also had to look into thing like our strengths & weaknesses. We have filled in this form and created some rules and roles.
 
 ![Team canvas](https://i.imgur.com/Y8mVBWh.png)
 
 #### Sketches
+
 We've made different sketch for the design. We had different ideas and make different drawing to visualize it.
 
 <img src="https://i.imgur.com/5a8B92n.jpg" alt="Your Image" width="200">
@@ -68,6 +70,7 @@ We've made different sketch for the design. We had different ideas and make diff
 
 
 #### The breakdown sketches
+
 eventually we made a design and we analyzed the page so we can create it in visual studio code
 
 <img src="https://i.imgur.com/hYJkDXC.jpg" alt="Your Image" width="400">
@@ -256,6 +259,7 @@ iframeContainers.forEach(container => {
 `SAMMY SCHRIJF HIER WAT HET PROCESS WAS VAN HET LOGO ONTWERP EN WEBSITE DESIGN`
 
 ## Contributing
+
 We have worked together a lot. For instance we started to think about what kind of website we wanted to create. Did we want to create an overview of everbody's card? Or did we want to create a kind of platform in which you can share your own profile card. One that is also interactive in which you can login and upvote?
 
 ![](https://i.imgur.com/uKwIU8D.png)
