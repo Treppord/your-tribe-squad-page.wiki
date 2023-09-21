@@ -257,4 +257,6 @@ iframeContainers.forEach(container => {
 
 ## Contributing
 
+![](https://i.imgur.com/uKwIU8D.png)
+
 `KOEN SCHRIJF HIER WAT IEDEREEN HEEFT GEDAAN VOOR T PROJECT`
